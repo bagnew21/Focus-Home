@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Focus Home</title>
+<meta name="description" content="Focus Home Privacy Policy. We collect minimal data and keep it on your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #F5F0E8;
+  --warm-white: #FDFBF7;
+  --ink: #1C1A16;
+  --ink-mid: #4A4640;
+  --ink-light: #8A8480;
+  --sage: #6B7B6A;
+  --sage-pale: #E8EDE7;
+  --border: rgba(28,26,22,0.1);
+  --border-med: rgba(28,26,22,0.18);
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--warm-white);
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+.page-header {
+  background: var(--cream);
+  padding: 3.5rem 2rem 2.5rem;
+  text-align: center;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.page-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+  display: block;
+}
+
+.page-title {
+  font-family: 'Lora', serif;
+  font-size: 2.4rem;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.page-meta {
+  font-size: 0.83rem;
+  color: var(--ink-light);
+  font-weight: 300;
+}
+
+.layout {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 3rem 2rem 5rem;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+/* TOC */
+.toc { position: sticky; top: 1.5rem; }
+
+.toc-title {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.35rem; }
+
+.toc-list a {
+  font-size: 0.8rem;
+  color: var(--ink-mid);
+  text-decoration: none;
+  line-height: 1.45;
+  display: block;
+  padding: 0.1rem 0;
+}
+
+/* CONTENT */
+.policy-content h2 {
+  font-family: 'Lora', serif;
+  font-size: 1.3rem;
+  color: var(--ink);
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  padding-top: 2rem;
+  border-top: 0.5px solid var(--border);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  scroll-margin-top: 1.5rem;
+}
+
+.policy-content h2:first-of-type {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.policy-content h3 {
+  font-size: 0.975rem;
+  color: var(--ink);
+  margin-top: 1.5rem;
+  margin-bottom: 0.45rem;
+  font-weight: 500;
+}
+
+.policy-content p {
+  font-size: 0.925rem;
+  color: var(--ink-mid);
+  line-height: 1.75;
+  margin-bottom: 0.875rem;
+  font-weight: 300;
+}
+
+.policy-content ul, .policy-content ol {
+  margin: 0.75rem 0 1rem 1.2rem;
+}
+
+.policy-content li {
+  font-size: 0.925rem;
+  color: var(--ink-mid);
+  line-height: 1.7;
+  margin-bottom: 0.35rem;
+  font-weight: 300;
+}
+
+.policy-content a { color: var(--sage); }
+
+.highlight-box {
+  background: var(--sage-pale);
+  border-left: 2px solid var(--sage);
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.highlight-box p {
+  color: var(--ink);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+  font-weight: 400;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.85rem;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 0.6rem 0.85rem;
+  background: var(--cream);
+  color: var(--ink);
+  font-weight: 500;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border-med);
+}
+
+.data-table td {
+  padding: 0.6rem 0.85rem;
+  color: var(--ink-mid);
+  border-bottom: 0.5px solid var(--border);
+  line-height: 1.55;
+  vertical-align: top;
+  font-weight: 300;
+}
+
+.data-table tr:last-child td { border-bottom: none; }
+
+.contact-block {
+  background: var(--cream);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+.contact-block p {
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.legal-footer {
+  font-size: 0.78rem;
+  color: var(--ink-light);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 0.5px solid var(--border);
+  line-height: 1.6;
+}
+
+.site-footer {
+  background: var(--ink);
+  color: rgba(245,240,232,0.5);
+  padding: 2rem 2rem;
+}
+
+.footer-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-logo {
+  font-family: 'Lora', serif;
+  color: #F5F0E8;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.footer-links { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; }
+.footer-links a {
+  font-size: 0.8rem;
+  color: rgba(245,240,232,0.5);
+  text-decoration: none;
+}
+
+@media (max-width: 680px) {
+  .layout { grid-template-columns: 1fr; gap: 2rem; }
+  .toc { display: none; }
+  .page-title { font-size: 1.8rem; }
+  .footer-inner { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <span class="page-label">Legal</span>
+  <h1 class="page-title">Privacy Policy</h1>
+  <p class="page-meta">Last updated: June 7, 2025 &nbsp;·&nbsp; Effective: June 7, 2025</p>
+</div>
+
+<div class="layout">
+
+  <aside class="toc">
+    <p class="toc-title">Contents</p>
+    <ul class="toc-list">
+      <li><a href="#overview">1. Overview</a></li>
+      <li><a href="#data-we-collect">2. Data We Collect</a></li>
+      <li><a href="#data-not-collected">3. Data We Do Not Collect</a></li>
+      <li><a href="#how-we-use">4. How We Use Your Data</a></li>
+      <li><a href="#data-sharing">5. Data Sharing</a></li>
+      <li><a href="#icloud">6. iCloud Sync</a></li>
+      <li><a href="#analytics">7. Analytics</a></li>
+      <li><a href="#subscriptions">8. Subscriptions &amp; Payments</a></li>
+      <li><a href="#children">9. Children's Privacy</a></li>
+      <li><a href="#your-rights">10. Your Rights</a></li>
+      <li><a href="#data-retention">11. Data Retention</a></li>
+      <li><a href="#security">12. Security</a></li>
+      <li><a href="#california">13. California (CCPA)</a></li>
+      <li><a href="#international">14. International (GDPR)</a></li>
+      <li><a href="#changes">15. Changes to This Policy</a></li>
+      <li><a href="#contact">16. Contact Us</a></li>
+    </ul>
+  </aside>
+
+  <main class="policy-content">
+
+    <div class="highlight-box">
+      <p><strong>The short version:</strong> Focus Home is designed to keep your data on your device. We do not sell your personal information. We do not share it with advertisers. Almost everything you do in the app stays on your iPhone.</p>
+    </div>
+
+    <h2 id="overview">1. Overview</h2>
+    <p>Focus Home ("we," "our," or "us") is a mobile application published by Focus Home for iOS devices. This Privacy Policy describes how we collect, use, and share information when you use the Focus Home application and related services (collectively, the "App").</p>
+    <p>By downloading or using Focus Home, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.</p>
+    <p>This policy applies to all users of Focus Home, including users of the free tier and Focus Home Premium subscribers.</p>
+
+    <h2 id="data-we-collect">2. Data We Collect</h2>
+    <p>We collect only what is necessary to provide the App's features. Most data is stored locally on your device and is never transmitted to our servers.</p>
+
+    <h3>2a. Data stored locally on your device (never sent to us)</h3>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+          <th>Where Stored</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Daily intentions</td>
+          <td>Display your intention on the launcher and widgets</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Launcher profiles &amp; settings</td>
+          <td>Save your work, home, and custom profile configurations</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Distraction app list</td>
+          <td>Apply friction rules to the apps you designate</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Focus Session history</td>
+          <td>Power your dashboard analytics</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Pickup &amp; launch counts</td>
+          <td>Calculate your focus score and dashboard metrics</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Custom reflection prompts (Premium)</td>
+          <td>Display your chosen prompts when opening distracting apps</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Schedule/automation settings (Premium)</td>
+          <td>Switch launcher profiles automatically</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td>Theme preferences (Premium)</td>
+          <td>Apply your selected visual theme</td>
+          <td>On-device only</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>2b. Data transmitted to our servers (with your permission)</h3>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+          <th>Condition</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Crash reports and diagnostic logs</td>
+          <td>Identify and fix bugs</td>
+          <td>Only if you consent to diagnostic sharing in iOS Settings</td>
+        </tr>
+        <tr>
+          <td>Aggregated, anonymized usage events (e.g., "Focus Session started")</td>
+          <td>Understand which features are used to improve the App</td>
+          <td>Only if you opt in to analytics (see Section 7)</td>
+        </tr>
+        <tr>
+          <td>Purchase receipts (validated by Apple)</td>
+          <td>Verify and activate Premium subscription</td>
+          <td>Only for Premium subscribers; processed by Apple</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>2c. Data processed by Apple on our behalf</h3>
+    <p>When you make a purchase through the App Store, Apple processes your payment information. We receive only a transaction receipt — we never see your name, credit card number, or billing address. Apple's handling of your payment data is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+
+    <h2 id="data-not-collected">3. Data We Do Not Collect</h2>
+    <p>Focus Home does not collect, store, or transmit:</p>
+    <ul>
+      <li>Your name, email address, or any account credentials</li>
+      <li>Your location, GPS data, or location history</li>
+      <li>Your contacts, photos, messages, or camera data</li>
+      <li>The content of your notifications or messages</li>
+      <li>Which specific apps you have installed (beyond what you designate within the App)</li>
+      <li>Biometric data of any kind</li>
+      <li>Your browsing history or activity in other apps</li>
+      <li>Any data for advertising, tracking, or behavioral profiling purposes</li>
+    </ul>
+    <p>We do not use any third-party advertising SDKs. We do not sell, rent, or license your personal information to any third party.</p>
+
+    <h2 id="how-we-use">4. How We Use Your Data</h2>
+    <p>We use the limited data we collect solely to:</p>
+    <ul>
+      <li>Provide and operate the App's features as you have configured them</li>
+      <li>Verify your Premium subscription status with Apple</li>
+      <li>Diagnose and fix technical problems (crash reports, if you have enabled iOS diagnostic sharing)</li>
+      <li>Understand aggregate usage patterns to improve the App (if you opt in to analytics)</li>
+      <li>Respond to your support requests</li>
+      <li>Comply with legal obligations</li>
+    </ul>
+    <p>We do not use your data for marketing, advertising, or any purpose beyond operating the App for your benefit.</p>
+
+    <h2 id="data-sharing">5. Data Sharing</h2>
+    <p>We do not sell, trade, or transfer your personal information to third parties. The only circumstances under which we may share data are:</p>
+    <ul>
+      <li><strong>Apple Inc.</strong> — for App Store purchases and, if enabled, iOS diagnostic and crash reporting</li>
+      <li><strong>iCloud (Apple)</strong> — for Premium users who enable iCloud sync (see Section 6)</li>
+      <li><strong>Analytics provider</strong> — anonymized, aggregated event data only, if you opt in (see Section 7)</li>
+      <li><strong>Legal requirements</strong> — if required by law, regulation, court order, or to protect the rights, property, or safety of our users or the public</li>
+      <li><strong>Business transfers</strong> — in the event of a merger, acquisition, or sale of assets, we will notify you before your data is transferred and becomes subject to a different privacy policy</li>
+    </ul>
+    <p>In every case, we share the minimum information necessary.</p>
+
+    <h2 id="icloud">6. iCloud Sync (Premium Feature)</h2>
+    <p>Focus Home Premium subscribers may enable iCloud sync, which uses Apple's CloudKit framework to synchronize your launcher profiles, settings, intentions, and preferences across your Apple devices.</p>
+    <p>When you enable iCloud sync:</p>
+    <ul>
+      <li>Your Focus Home data is stored in your personal iCloud account, which is managed by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a></li>
+      <li>We do not have access to your iCloud data — it is encrypted and accessible only by your Apple ID</li>
+      <li>You can disable iCloud sync and delete your iCloud data at any time in iOS Settings → [Your Name] → iCloud → Focus Home</li>
+    </ul>
+    <p>iCloud sync is optional and disabled by default. You can use Focus Home Premium without enabling it.</p>
+
+    <h2 id="analytics">7. Analytics</h2>
+    <p>We use a privacy-focused analytics tool to understand how the App is used in aggregate — for example, how often users start Focus Sessions or which launcher profiles are most popular. This helps us prioritize improvements.</p>
+    <p>If you choose to opt in:</p>
+    <ul>
+      <li>Events are anonymized and aggregated before transmission — we cannot trace any event back to an individual user</li>
+      <li>No personally identifiable information is included in analytics events</li>
+      <li>No advertising identifiers (IDFA) are used</li>
+      <li>You can opt out at any time in Focus Home Settings → Privacy → Analytics</li>
+    </ul>
+    <p>Analytics sharing is disabled by default. We will ask for your permission the first time you open the App. You may change your choice at any time.</p>
+
+    <h2 id="subscriptions">8. Subscriptions and Payments</h2>
+    <p>Focus Home Premium is offered as a monthly auto-renewing subscription at $1.99/month, processed entirely through the Apple App Store using Apple's in-app purchase system.</p>
+    <ul>
+      <li>Payment is charged to your Apple ID account at confirmation of purchase</li>
+      <li>Your subscription automatically renews monthly unless cancelled at least 24 hours before the end of the current period</li>
+      <li>You can manage or cancel your subscription at any time in your App Store account settings (Settings → [Your Name] → Subscriptions)</li>
+      <li>No refunds are provided for partial subscription periods, except as required by applicable law or Apple's policies</li>
+      <li>We do not store or have access to your payment card information at any time</li>
+    </ul>
+    <p>For questions about billing, please contact Apple Support at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+
+    <h2 id="children">9. Children's Privacy</h2>
+    <p>Focus Home is not directed to children under the age of 13 (or under 16 in the European Economic Area). We do not knowingly collect personal information from children under these ages.</p>
+    <p>If you are a parent or guardian and believe your child has provided us with personal information, please contact us at <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a> and we will promptly delete such information.</p>
+    <p>Focus Home does not contain advertising and does not enable in-app purchases outside of the Premium subscription described above.</p>
+
+    <h2 id="your-rights">10. Your Rights</h2>
+    <p>Because almost all of your Focus Home data lives on your device, you have complete control over it at all times.</p>
+    <h3>Deleting your data</h3>
+    <ul>
+      <li><strong>Delete the App:</strong> Deleting Focus Home from your device permanently removes all locally stored data associated with the App</li>
+      <li><strong>iCloud data (Premium):</strong> Go to iOS Settings → [Your Name] → iCloud → Manage Account Storage → Focus Home to delete your iCloud data</li>
+      <li><strong>Analytics opt-out:</strong> Go to Focus Home Settings → Privacy → Analytics and disable analytics</li>
+    </ul>
+    <h3>Accessing your data</h3>
+    <p>All your Focus Home data is visible and accessible within the App itself — your dashboard, settings, and profiles contain the complete picture of what is stored.</p>
+    <h3>Contacting us</h3>
+    <p>To exercise any right, request a copy of data we hold about you, or ask us to delete any data, contact us at <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a>. We will respond within 30 days.</p>
+
+    <h2 id="data-retention">11. Data Retention</h2>
+    <p>Local data (your intentions, profiles, and session history) is retained on your device until you delete the App or manually clear it within the App's settings.</p>
+    <p>If you contact us for support, we retain your correspondence for up to 12 months to provide ongoing assistance, after which it is deleted.</p>
+    <p>Anonymized, aggregated analytics data (if you opt in) does not expire, as it cannot be linked back to any individual.</p>
+
+    <h2 id="security">12. Security</h2>
+    <p>We take reasonable measures to protect the information associated with Focus Home:</p>
+    <ul>
+      <li>Local data is stored using iOS's standard secure storage mechanisms and is protected by your device's passcode and encryption</li>
+      <li>Any data transmitted to our servers (crash reports, analytics if opted in) is encrypted in transit using TLS</li>
+      <li>iCloud sync uses Apple's end-to-end encryption for CloudKit data</li>
+    </ul>
+    <p>No method of electronic storage or transmission is 100% secure. If you believe a security incident has occurred, please contact us immediately at <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a>.</p>
+
+    <h2 id="california">13. California Residents — CCPA</h2>
+    <p>If you are a California resident, the California Consumer Privacy Act (CCPA) gives you specific rights regarding your personal information.</p>
+    <h3>Right to Know</h3>
+    <p>You have the right to request information about the categories and specific pieces of personal information we have collected about you in the past 12 months. Given our minimal data collection, we can answer most such requests by pointing you to this policy and the data visible in the App itself.</p>
+    <h3>Right to Delete</h3>
+    <p>You may request deletion of your personal information by contacting us at <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a>. Most deletion can be accomplished immediately by deleting the App.</p>
+    <h3>Right to Non-Discrimination</h3>
+    <p>We will not discriminate against you for exercising your CCPA rights.</p>
+    <h3>Do Not Sell</h3>
+    <p>We do not sell personal information. We do not share personal information with third parties for cross-context behavioral advertising.</p>
+    <p>To submit a request under CCPA, contact us at <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a> with subject line "CCPA Request."</p>
+
+    <h2 id="international">14. International Users — GDPR</h2>
+    <p>If you are located in the European Economic Area (EEA), United Kingdom, or Switzerland, you have the following rights under the General Data Protection Regulation (GDPR) or equivalent national laws:</p>
+    <ul>
+      <li><strong>Right of access</strong> — to know what personal data we hold about you</li>
+      <li><strong>Right to rectification</strong> — to have inaccurate data corrected</li>
+      <li><strong>Right to erasure ("right to be forgotten")</strong> — to have your personal data deleted</li>
+      <li><strong>Right to restriction of processing</strong> — to ask us to limit how we use your data</li>
+      <li><strong>Right to data portability</strong> — to receive your data in a structured, machine-readable format</li>
+      <li><strong>Right to object</strong> — to object to our processing of your data in certain circumstances</li>
+      <li><strong>Rights related to automated decision-making</strong> — Focus Home does not use automated decision-making or profiling</li>
+    </ul>
+    <p>Our lawful basis for processing personal data is <strong>performance of a contract</strong> (providing the App's features you have requested) and <strong>legitimate interests</strong> (improving the App through anonymized analytics, with your consent).</p>
+    <p>To exercise these rights, contact us at <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a>. You also have the right to lodge a complaint with your local supervisory authority.</p>
+    <p>Data transmitted to our servers (crash reports, analytics) may be processed in the United States. We rely on Apple's standard contractual clauses for such transfers where required.</p>
+
+    <h2 id="changes">15. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will:</p>
+    <ul>
+      <li>Update the "Last updated" date at the top of this page</li>
+      <li>Post the revised policy at this URL</li>
+      <li>For material changes, notify you via an in-app notice or App Store update release notes</li>
+    </ul>
+    <p>Your continued use of Focus Home after any change becomes effective constitutes your acceptance of the updated policy. We encourage you to review this policy periodically.</p>
+
+    <h2 id="contact">16. Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us:</p>
+    <div class="contact-block">
+      <p><strong>Focus Home</strong></p>
+      <p>Email: <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a></p>
+      <p>Support: <a href="mailto:wbasidehustle@gmail.com">wbasidehustle@gmail.com</a></p>
+      <p style="margin-top:0.75rem; font-size:0.85rem; color:var(--ink-light);">We will respond to all legitimate privacy inquiries within 30 days.</p>
+    </div>
+
+    <p class="legal-footer">This Privacy Policy was written for Focus Home, an iOS application. Apple, App Store, iCloud, CloudKit, and iOS are trademarks of Apple Inc. This policy does not constitute legal advice. Please consult a qualified attorney for legal guidance specific to your situation.</p>
+
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="footer-logo">Focus Home</span>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="mailto:wbasidehustle@gmail.com">Support</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
